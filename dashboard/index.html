@@ -1,15 +1,21 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Token Radar: pre-token protocols ranked by implied value</title>
-<link rel="stylesheet" href="app.css">
-</head>
-<body>
-<a class="skip" href="#board">Skip to the board</a>
-<main id="board" tabindex="-1" aria-busy="true"></main>
-<script src="../data.js"></script>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Token Radar: protocols that record no token yet, ranked by the value a launch could carry, each with a plan for farming it.">
+    <title>Token Radar — pre-token protocols by implied value</title>
+    <link rel="stylesheet" href="app.css">
+  </head>
+  <body>
+    <!-- app.js builds the whole page inside #board from window.RADAR (data.js,
+         written by main.ts beside this directory). Nothing is fetched: the
+         board, the detail drawer and the filters all run on that one script. -->
+    <a class="skip" href="#board">Skip straight to the board</a>
+    <main id="board" tabindex="-1" aria-busy="true">
+      <noscript><p>This radar is drawn by script from its bundled data; enable JavaScript to read it.</p></noscript>
+    </main>
+    <script src="../data.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
